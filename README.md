@@ -24,7 +24,7 @@ LDAP работает на следующих портах:
 
 **Основные компоненты LDAP**
 
-![[Pasted image 20261201100437.png]]
+![image_1](/images/image_1.png)
 
 - **Атрибуты** — пара «ключ-значение». Пример атрибута: mail: admin@example.com
 - **Записи (entry)** — набор атрибутов под именем, используемый для описания чего-либо
@@ -257,11 +257,11 @@ Valid starting       Expires              Service principal
 https://ipa.otus.lan/
 ```
 
-![[Pasted image 20261208210449.png]]
+![image_2](/images/image_2.png)
 
 Откроется окно управления FreeIPA-сервером. В имени пользователя укажем admin, в пароле укажем наш IPA admin password и нажмём войти.
 
-![[Pasted image 20261208210849.png]]
+![image_3](/images/image_3.png)
 
 Откроется веб-консоль управления FreeIPA. Данные во FreeIPA можно вносить как через веб-консоль, так и средствами командной строки.
 
@@ -520,7 +520,7 @@ Enter it again:
 [root@client1 ~]#
 ```
 
-![[Screenshot 2026-12-09 at 17-57-44 Identity Management.png]]
+![image_4](/images/image_4.png)
 
 Система запросит у нас пароль и попросит ввести новый пароль. 
 
